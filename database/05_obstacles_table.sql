@@ -1,0 +1,13 @@
+USE accessible_navigation;
+
+CREATE TABLE IF NOT EXISTS obstacles (
+  id VARCHAR(64) PRIMARY KEY,
+  location VARCHAR(160) NOT NULL,
+  corridor_id VARCHAR(64) NOT NULL,
+  obstacle_type VARCHAR(120) NOT NULL,
+  severity VARCHAR(20) NOT NULL DEFAULT 'medium',
+  blocked BOOLEAN NOT NULL DEFAULT TRUE,
+  reported_at VARCHAR(80) NOT NULL DEFAULT 'Just now',
+  details VARCHAR(500) NULL,
+  updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
