@@ -1,0 +1,18 @@
+USE accessible_navigation;
+
+CREATE TABLE IF NOT EXISTS buildings (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  code VARCHAR(24) NOT NULL UNIQUE,
+  name VARCHAR(160) NOT NULL,
+  total_floors INT NOT NULL DEFAULT 3,
+  ada_certified BOOLEAN NOT NULL DEFAULT TRUE
+);
+
+CREATE TABLE IF NOT EXISTS floors (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  building_id INT NOT NULL,
+  floor_level INT NOT NULL,
+  label VARCHAR(80) NOT NULL,
+  elevator_available BOOLEAN NOT NULL DEFAULT TRUE,
+  CONSTRAINT fk_floor_building FOREIGN KEY (building_id) REFERENCES buildings(id) ON DELETE CASCADE
+);
