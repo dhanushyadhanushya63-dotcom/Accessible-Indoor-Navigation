@@ -1,0 +1,26 @@
+-- Master MySQL 8.4 Installation Script for NaviAble
+SOURCE 01_create_database.sql;
+SOURCE 02_users_table.sql;
+SOURCE 03_graph_nodes_table.sql;
+SOURCE 04_graph_edges_table.sql;
+SOURCE 05_obstacles_table.sql;
+SOURCE 06_navigation_history_table.sql;
+SOURCE 07_buildings_floors_table.sql;
+SOURCE 08_audit_logs_table.sql;
+SOURCE 09_tamil_translations_table.sql;
+SOURCE seeds/01_seed_users.sql;
+SOURCE seeds/02_seed_nodes_core.sql;
+SOURCE seeds/03_seed_nodes_corridors.sql;
+SOURCE seeds/04_seed_nodes_rooms.sql;
+SOURCE seeds/05_seed_edges.sql;
+SOURCE seeds/06_seed_obstacles.sql;
+SOURCE seeds/07_seed_history.sql;
+SOURCE seeds/08_seed_buildings.sql;
+SOURCE seeds/09_seed_tamil_translations.sql;
+SOURCE indexes/01_user_indexes.sql;
+SOURCE indexes/02_graph_indexes.sql;
+SOURCE indexes/03_obstacle_indexes.sql;
+SOURCE indexes/04_history_indexes.sql;
+SOURCE views/01_v_accessible_edges.sql;
+SOURCE views/02_v_active_obstacles.sql;
+SOURCE views/03_v_user_journey_summary.sql;
